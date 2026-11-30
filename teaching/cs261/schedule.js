@@ -289,7 +289,8 @@ let days = {
     "<strong><emph>Thanksgiving</emph></strong>",
     "",
     // wk 14
-    "Start Hashing: Entry<K,V> class, hashcode()",
+    "HashMaps: Usage and Problem solving with",
+    // "Start Hashing: Entry<K,V> class, hashcode()",
     "HashMaps: open addressing and rehashing",
     "HashMaps: chaining",
     "Lab 13: Hashing Lab",
