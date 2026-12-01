@@ -213,9 +213,9 @@ let days = {
     "<strong>Thanksgiving</strong>",
       "",
     // wk 14
+    "Cancelled - power out",
     "Indexing: static vs. dynamic hashing",
     "Indexing: extendible hashing",
-    "Work!",
     // "Start transactions: ACID, serializability",
     // "Transactions: serializability test, precedence graphs",
     // "Transactions: concurrency control",
