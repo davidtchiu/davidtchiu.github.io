@@ -294,6 +294,8 @@ let days = {
     "HashMaps: open addressing and rehashing",
     "HashMaps: chaining",
     "Lab 13: Hashing Lab",
+    "Notes: <a href='https://drive.google.com/file/d/1LiP0p9Nmn2B196wsd7D-CXe-NkzTwN-J/view?usp=drive_link'>8. Hashing</a>" + "<br>" +
+      "Worksheet: <a href='https://drive.google.com/file/d/1_4c9J20gZUWOp9XngwE-0jyGEOnd3aJ6/view?usp=drive_link'>HashMap</a>" + "<br>" +
     "",
     // wk 15
     "Merge Sort",
