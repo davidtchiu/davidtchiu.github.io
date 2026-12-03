@@ -82,7 +82,8 @@ The following file(s) have been provided for this lab.
   > [Adam=3.2, Jan=2.5, Tony=3.0, Aaron=3.2, David=4.0, Brad=3.9]
   ```
 
-- Implement the `V remove(K key)` method. It uses the same linear-probing pattern as `get()`. If you come across a `null`, then simply return `null`, because it indicates that an entry with the key was not found. If the key is found, you *cannot* simply set the array entry to `null` because it breaks the linear-probing algorithm you use for both `get()` and `put()`. Instead,  you *must* keep the `Entry` in place, but just set the key portion of the Entry to `null`. This is called a "tombstone" or "sentinel" entry.
+- Implement the `V remove(K key)` method. It uses the same linear-probing pattern as `get()`. If you come across a `null`, then simply return `null`, because it indicates that an entry with the key was not found. If the key is found, you *cannot* simply set the array entry to `null` because it breaks the linear-probing algorithm you use for both `get()` and `put()`. Instead,  you *must* keep the `Entry` in place, but just set the key portion of the Entry to `null`. This renders that entry to be a **tombstone** entry -- dead, but needs to stay so that the entry "chain" survives.
+  - Don't forget to return the value.
 
 - **Updating put():** After you've implemented and tested `remove(K key)`, you have to go back and update the `put()` method to account for the presence of tombstones. It needs to check for the tombstone `key`, and if found, it can place a new entry there. Remember that you can't just stop probing as soon as you find the tombstone entry. Bookmark the location of the first tombstone you find, and keep probing, because the `key` might actually be further down. If you continue probing and find a `null` entry, then go back to the first tombstone you found, and place the new entry there. 
 
