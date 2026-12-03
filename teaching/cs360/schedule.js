@@ -219,6 +219,7 @@ let days = {
     // "Start transactions: ACID, serializability",
     // "Transactions: serializability test, precedence graphs",
     // "Transactions: concurrency control",
+      "Notes: <a href='https://drive.google.com/file/d/1VPu04xBM7kqIhAXYDhVLvg500EUPbJRR/view?usp=drive_link'>10. Hashing</a>" + "<br>" + 
       "",
     // wk 15
     "<strong><emph>Group Demos Day 1</emph></strong>",
