@@ -220,7 +220,7 @@ let days = {
     // "Transactions: serializability test, precedence graphs",
     // "Transactions: concurrency control",
       "Notes: <a href='https://drive.google.com/file/d/1VPu04xBM7kqIhAXYDhVLvg500EUPbJRR/view?usp=drive_link'>10. Hashing</a>" + "<br>" + 
-      "",
+      "Worksheet: <a href='https://drive.google.com/file/d/1wqFBjv84IOXmbt4S_TWjFDAtk1sDNqWN/view?usp=drive_link'>Extendible Hashing</a>",
     // wk 15
     "<strong><emph>Group Demos Day 1</emph></strong>",
     "<strong><emph>Group Demos Day 2</emph></strong>",
