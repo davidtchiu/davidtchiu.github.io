@@ -148,12 +148,12 @@ let days = {
           url: "lab12.bst/",
           due: "11/20/2026",
         },
-      //   {
-      //     name: "Lab 13",
-      //     title: "Maps Lab",
-      //     url: "lab13.map/",
-      //     due: "12/5/2025",
-      //   },
+        {
+          name: "Lab 13",
+          title: "Maps Lab",
+          url: "lab13.map/",
+          due: "12/4/2026",
+        },
         // {
         //   name: "Lab 12",
         //   title: "Sorting Lab",
