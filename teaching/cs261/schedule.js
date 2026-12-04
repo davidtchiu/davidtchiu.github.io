@@ -292,8 +292,8 @@ let days = {
     "HashMaps: Usage and Problem solving with",
     // "Start Hashing: Entry<K,V> class, hashcode()",
     "HashMaps: open addressing and rehashing",
-    "HashMaps: chaining",
     "Lab 13: Hashing Lab",
+    "HashMaps: chaining",
     "Notes: <a href='https://drive.google.com/file/d/1LiP0p9Nmn2B196wsd7D-CXe-NkzTwN-J/view?usp=drive_link'>8. Hashing</a>" + "<br>" +
       "Worksheet: <a href='https://drive.google.com/file/d/1_4c9J20gZUWOp9XngwE-0jyGEOnd3aJ6/view?usp=drive_link'>HashMap Use</a>" + "<br>" +
       "",
@@ -309,6 +309,7 @@ let days = {
     "",
     "",
     "Notes: <a href='https://drive.google.com/open?id=1fgJFWRUY5wnpPmXOFHdeYkAA_cQolYPU&usp=drive_fs'>Study Guide 3</a> (<a href='https://drive.google.com/open?id=1CFLefcQc6omlLnqEbnKQaMvLPpvZKVP_&usp=drive_fs'>Sol'n</a>, <a href='https://drive.google.com/open?id=1U9gcw54xNQB3lbVgzJe70Ty4TlrBunI3&usp=drive_fs'>Code</a>)" + "<br>" +
+      "",
 
   ],
 };
