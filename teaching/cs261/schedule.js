@@ -308,7 +308,8 @@ let days = {
     "<strong><emph>Final Exam (Comprehensive)<br/>12:00-2:00</strong></emph>",
     "",
     "",
-    "",
+    "Notes: <a href='https://drive.google.com/open?id=1fgJFWRUY5wnpPmXOFHdeYkAA_cQolYPU&usp=drive_fs'>Study Guide 3</a> (<a href='https://drive.google.com/open?id=1CFLefcQc6omlLnqEbnKQaMvLPpvZKVP_&usp=drive_fs'>Sol'n</a>, <a href='https://drive.google.com/open?id=1U9gcw54xNQB3lbVgzJe70Ty4TlrBunI3&usp=drive_fs'>Code</a>)" + "<br>" +
+
   ],
 };
 
