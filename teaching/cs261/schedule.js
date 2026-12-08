@@ -302,7 +302,8 @@ let days = {
     "Quick Sort",
     "<strong>Reading Period</strong>",
     "<strong>Reading Period</strong>",
-    "",
+    "Notes: <a href='https://drive.google.com/open?id=1cRT4Dmb95IirN08WrvuHyBQAIj1sh48R&usp=drive_fs'>9. Sorting</a>" + "<br>"
+      ,
     // wk final
     "",
     "<strong><emph>Final Exam (Comprehensive)<br/>12:00-2:00</strong></emph>",
