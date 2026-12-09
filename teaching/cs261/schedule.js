@@ -302,7 +302,8 @@ let days = {
     "Quick Sort",
     "<strong>Reading Period</strong>",
     "<strong>Reading Period</strong>",
-    "Notes: <a href='https://drive.google.com/open?id=1cRT4Dmb95IirN08WrvuHyBQAIj1sh48R&usp=drive_fs'>9. Sorting</a>" + "<br>"
+    "Notes: <a href='https://drive.google.com/open?id=1cRT4Dmb95IirN08WrvuHyBQAIj1sh48R&usp=drive_fs'>9. Sorting</a>" + "<br>" +
+      "Worksheet: <a href='https://drive.google.com/file/d/1qu3SCRbM9atiLGdzcMGJP_SHe5GAuEKQ/view?usp=drive_link'>Quicksort</a>",
       ,
     // wk final
     "",
