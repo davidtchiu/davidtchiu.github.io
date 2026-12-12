@@ -14,12 +14,12 @@ let days = {
   lectures: [
     // wk 1
     "<strong>MLK Day<br/>(no class)</strong>",
-    "Course syllabus; setting expectations; start Git",
-      "Lab: <a href='../cs220/lab.git1'>Git Lab 1</a>"
+    "Course syllabus; setting expectations; Start Git",
     ,
     // wk 2
     "Git: ignoring, undoing; Git Lab 1",
     "Github: pulling, pushing; Git Lab on braching",
+      "Lab: <a href='../cs220/lab.git1'>Git Lab 1</a>" + "<br>" +
       "Lab: <a href='../cs220/lab.git2'>Git Lab 2</a>"
     ,
     // wk 3
@@ -36,12 +36,12 @@ let days = {
     // wk 5
     "Discussion: Euclid", // 
     "Work or Scrutiny: odds",
-      "Reading: "
+      "Reading: <a href='https://www.euclids-elements.org/elements/books/bookVII/propositions/propVII2/'>Elements Book VII Prop 2"
       ,
     // wk 6
     "Discussion: Ada and Babbage", // tech, resource, and data discussions
     "Work or Scrutiny: evens",
-      "Reading: Innovators Chap 1"
+      "Reading: Innovators, Chap 1"
       ,
     // wk 7
     "Screening: Calculating Ada",
