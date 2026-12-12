@@ -1,7 +1,7 @@
 ## CS 498 - Capstone Planning Seminar
 
 Instructor: David Chiu\
-Lecture: Mon/Fri 1:00 - 1:50 in TH 409\
+Lecture: Mon/Fri 12:00 - 1:20 in TH 399\
 Office Hours: Drop in when door's open, or
 <!-- Google Calendar Appointment Scheduling begin -->
 <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet">
