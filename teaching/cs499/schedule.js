@@ -15,11 +15,12 @@ let days = {
     // wk 1
     "<strong>MLK Day<br/>(no class)</strong>",
     "Course syllabus; setting expectations; start Git",
-      "Lab: ",
+      "Lab: <a href='../cs220/lab.git1'>Git Lab 1</a>"
+    ,
     // wk 2
     "Git: ignoring, undoing; Git Lab 1",
     "Github: pulling, pushing; Git Lab on braching",
-      "Lab: "
+      "Lab: <a href='../cs220/lab.git2'>Git Lab 2</a>"
     ,
     // wk 3
     "Discussion: Ancient Babylonians",
