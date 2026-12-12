@@ -211,8 +211,8 @@ let days = {
     "Notes: <a href='https://drive.google.com/file/d/1qMLvRo_hrt22o8Qr9d9-miazyjZn7Via/view?usp=drive_link'>9. Virtual Memory</a>" + "<br/>" +
       "",
     // wk final
-    "<strong><emph>Final Exam (Cumulative)<br/>4:00-6:00</emph></strong>",
     "",
+    "<strong><emph>Final Exam (Cumulative)<br/>12:00-2:00</emph></strong>",
     "",
     "Study: <a href='https://drive.google.com/file/d/154lEXT2v7EL92D1jsEFAPl85DBwBrvNl/view?usp=drive_link'>Final Exam Study Guide</a>" + "<br/>",
     // "Final Study Guide: <a href='RG1.pdf'>Part 1</a>, <a href='RG2.pdf'>Part 2</a>"
