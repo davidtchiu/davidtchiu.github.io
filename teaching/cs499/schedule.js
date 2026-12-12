@@ -25,12 +25,13 @@ let days = {
     // wk 3
     "Discussion: Ancient Babylonians",
     "Work or Scrutiny: odds",
-      "Reading: <a href='https://drive.google.com/drive/u/0/folders/19TvHQsPn1a_gqAUK1H0biZDQZ-VPRrkD'>Ancient Bablyonian Algos</a>" + "<br>" +
+      "Reading: <a href='https://drive.google.com/file/d/1uh_EGzpqH4xVik-L-jJVr2QsKESkXXVN/view?usp=drive_link'>Babylonian Mathematics</a>" + "<br>" + 
+      "Reading: <a href='https://drive.google.com/file/d/1YMTwtQwo0hKZcMlnGkwGc0MscgLVi4x7/view?usp=drive_link'>Ancient Bablyonian Algos</a>" + "<br>" +
       "",
     // wk 4
     "Discussion: Egyptian Multiplication", // 
     "Work or Scrutiny: evens",
-      "Reading: <a href='https://drive.google.com/drive/u/0/folders/1UZkWOCco53ALPhrhpQpDOhWO6cfkBWgo'>Rhind Papyrus</a>" + "<br>" +
+      "Reading: <a href='https://drive.google.com/file/d/1Gc2KJQo67vMR6yNgouRqii7we0mlHA2F/view?usp=drive_link'>Rhind Papyrus</a>" + "<br>" +
       "",
     // wk 5
     "Discussion: Euclid", // 
