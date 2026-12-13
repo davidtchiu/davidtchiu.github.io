@@ -15,7 +15,7 @@ let days = {
     // wk 1
     "<strong>MLK Day<br/>(no class)</strong>",
     "Course syllabus; setting expectations; Start Git",
-    ,
+    "",
     // wk 2
     "Git: ignoring, undoing; Git Lab 1",
     "Github: pulling, pushing; Git Lab on braching",

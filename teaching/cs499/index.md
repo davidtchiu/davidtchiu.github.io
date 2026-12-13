@@ -1,7 +1,7 @@
-## CS 498 - Capstone Planning Seminar
+## CS 499 - Capstone in Computer Science
 
 Instructor: David Chiu\
-Lecture: Mon/Fri 12:00 - 1:20 in TH 399\
+Lecture: Mon/Fri 12:00 - 1:20 in TH 409\
 Office Hours: Drop in when door's open, or
 <!-- Google Calendar Appointment Scheduling begin -->
 <link href="https://calendar.google.com/calendar/scheduling-button-script.css" rel="stylesheet">
