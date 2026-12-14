@@ -7,6 +7,12 @@ let days = {
   ],
   assignments: {
     homework: [
+      // {
+      //   name: "Hwk 1 (written)",
+      //   title: "The Relational Model",
+      //   url: "hwk1.rel/",
+      //   due: "9/11/2026", // wk2, friday
+      // },
     ],
     labs: [
     ],
