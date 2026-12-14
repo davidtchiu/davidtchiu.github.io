@@ -47,11 +47,12 @@ let days = {
     // wk 6
     "Discussion: Ada and Babbage", // tech, resource, and data discussions
     "Work or Scrutiny: evens",
-      "Reading: Innovators, Chap 1"
+      "Reading: The Innovators, Chap 1, pg 7-33"
       ,
     // wk 7
-    "Screening: Calculating Ada",
+    "Discussion: Computer Pioneers",
     "Work or Scrutiny: odds",
+      "Reading: The Innovators, Chap 2, pp 35-85",
       "",
     // wk 8
     "<strong><emph>Spring break</emph></strong>",
@@ -61,25 +62,25 @@ let days = {
     "Show-n-Tell: evens",
     "Show-n-Tell: odds",
       "",
-      // wk 10
-    "Discussion: Early Computers",
+    // wk 10
+    "Discussion: Early Programming",
     "Work or Scrutiny: evens",
-      "Reading: ",
+      "Reading: The Innovators, Chap 3, pp 85-129",
     // wk 11
     "Discussion: Bell Labs, Transistor",
     "Work or Scrutiny: odds",
-      "Reading: ",
+      "Reading: The Innovators, Chap 4, pg 131-169",
     // wk 12
+    "Discussion: The Chip",
+    "Work or Scrutiny: odds",
+      "Reading: The Innovators, Chap 5, pg 171-199",
+    // wk 13
     "Screening: Fairchild Semiconductors",
     "Work or Scrutiny: evens",
       "",
-    // wk 13
-    "Team-led discussion: Topic TBD",
-    "Work or Scrutiny: odds",
-      "Reading: ",
     // wk 14
     "Team-led discussion: Topic TBD",
-    "Work or Scrutiny: evens",
+    "Work or Scrutiny: odds",
       "Reading: ",
     // wk 15
     "Team-led discussion: Topic TBD",

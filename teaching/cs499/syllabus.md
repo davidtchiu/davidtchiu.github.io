@@ -1,8 +1,8 @@
-## CS 498 - Capstone Planning Seminar - Syllabus
+## CS 499 - Capstone in Computer Science - Syllabus
 
 #### Course Info
 - Instructor: David Chiu
-- Web page: [https://davidtchiu.github.io/teaching/cs498/](https://davidtchiu.github.io/teaching/cs498/)
+- Web page: [https://davidtchiu.github.io/teaching/cs499/](https://davidtchiu.github.io/teaching/cs499/)
 - Email: [dchiu@pugetsound.edu](mailto://dchiu@pugetsound.edu)
 - Office Hours: Drop in when door's open, or schedule an appointment using the QR code below\
     <img width="85px" src="../../calendar-qrcode.png" />
