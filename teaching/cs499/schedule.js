@@ -53,7 +53,6 @@ let days = {
     "Discussion: Computer Pioneers",
     "Work or Scrutiny: odds",
       "Reading: The Innovators, Chap 2, pp 35-85",
-      "",
     // wk 8
     "<strong><emph>Spring break</emph></strong>",
     "<strong><emph>Spring break</emph></strong>",
