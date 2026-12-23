@@ -45,14 +45,17 @@ let days = {
       "Reading: <a href='https://www.euclids-elements.org/elements/books/bookVII/propositions/propVII2/'>Elements Book VII Prop 2"
       ,
     // wk 6
-    "Discussion: Ada and Babbage", // tech, resource, and data discussions
+    "Discussion: Babbage's Engines", // tech, resource, and data discussions
     "Work or Scrutiny: evens",
       "Reading: The Innovators, Chap 1, pg 7-33"
       ,
     // wk 7
-    "Discussion: Computer Pioneers",
+    "Discussion: Ada Lovelace and Note G",
     "Work or Scrutiny: odds",
-      "Reading: The Innovators, Chap 2, pp 35-85",
+      "Reading: The Innovators, Chap 1, pg 7-33",
+      "Optional: <a href='https://writings.stephenwolfram.com/2015/12/untangling-the-tale-of-ada-lovelace/'>Untangling the Tale of Ada Lovelace</a>",
+      "Optional: <a href='https://www.fourmilab.ch/babbage/sketch.html'>Menabrea Translation</a>",
+      ,
     // wk 8
     "<strong><emph>Spring break</emph></strong>",
     "<strong><emph>Spring break</emph></strong>",
@@ -62,6 +65,9 @@ let days = {
     "Show-n-Tell: odds",
       "",
     // wk 10
+    "Discussion: Early computers",
+    "Work or Scrutiny: evens",
+      "Reading: The Innovators, Chap 2, pp 35-85",
     "Discussion: Early Programming",
     "Work or Scrutiny: evens",
       "Reading: The Innovators, Chap 3, pp 85-129",
