@@ -1,9 +1,9 @@
-## CS 475 - Operating Systems - Syllabus
+## CS 456 - Operating Systems - Syllabus
 
 
 #### Course Info
 - Instructor: David Chiu
-- Web page: [https://davidtchiu.github.io/teaching/cs475/](https://davidtchiu.github.io/teaching/cs475/)
+- Web page: [https://davidtchiu.github.io/teaching/cs456/](https://davidtchiu.github.io/teaching/cs456/)
 - Email: [dchiu@pugetsound.edu](mailto://dchiu@pugetsound.edu)
 - Office: TH 303
 - Office Hours: Drop in when door's open, or schedule an appointment using the QR code below\

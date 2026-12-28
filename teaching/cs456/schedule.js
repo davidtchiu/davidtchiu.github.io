@@ -20,71 +20,71 @@ let days = {
         title: "Setting up VSCode",
         url: "hwk1.vscode/",
         weekAssigned: 1,
-        due: "1/23/2026", // Fri, wk 1
+        due: "1/22/2027", // Fri, wk 1
       },
       // {
       //   name: "Hwk 2 (wordstats)",
       //   title: "Word Stats",
       //   url: "hwk2.wordstat/",
       //   weekAssigned: 2,
-      //   due: "2/2/2026",  // Mon, wk 3
+      //   due: "2/1/2027",  // Mon, wk 3
       // },
       // {
       //   name: "Hwk 3 (ls2)",
       //   title: "A Suped-Up ls",
       //   url: "hwk3.ls2/",
       //   weekAssigned: 3,
-      //   due: "2/13/2026",   // Fri, wk 4
+      //   due: "2/12/2027",   // Fri, wk 4
       // },
       // {
       //   name: "Hwk 4 (dsh)",
       //   title: "David Shell",
       //   url: "hwk4.dsh/",
       //   weekAssigned: 5,
-      //   due: "3/4/2026", // Wed, wk 7
+      //   due: "3/3/2027", // Wed, wk 7
       // },
       // {
       //   name: "Hwk 5 (sobel)",
       //   title: "Multithreaded Convolution",
       //   url: "hwk5.sobel/",
       //   weekAssigned: 8,
-      //   due: "3/20/2026",  // Fri, wk 9 (spring break - is this a good idea?)
+      //   due: "3/19/2027",  // Fri, wk 9 (spring break - is this a good idea?)
       // },
       // {
       //   name: "Hwk 6 (sched)",
       //   title: "Stressin' out the Scheduler",
       //   url: "hwk6.sched/",
       //   weekAssigned: 10,
-      //   due: "4/1/2026",  // Wed, wk 11
+      //   due: "3/30/2027",  // Wed, wk 11
       // },
       // {
       //   name: "Hwk 7 (thebar)",
       //   title: "The Bartender",
       //   url: "hwk7.thebar/",
       //   weekAssigned: 11,
-      //   due: "4/13/2026", // Fri, wk 13
+      //   due: "4/12/2027", // Fri, wk 13
       // },
       // {
       //   name: "Hwk 7 (ts_hashmap)",
       //   title: "Thread-Safe Hashmap",
       //   url: "hwk7.hashmap/",
       //   weekAssigned: 11,
-      //   due: "4/8/2026", // Fri, wk 12
+      //   due: "4/7/2027", // Fri, wk 12
       // },
       // {
       //   name: "Hwk 8 (phils)",
       //   title: "Deadlock-Free Philosophers",
       //   url: "hwk7.phils/",
       //   weekAssigned: 12,
-      //   due: "4/17/2026", // Fri, wk 13
+      //   due: "4/16/2027", // Fri, wk 13
       // },
-      {
-        name: "Hwk 8",
-        title: "Technical Report",
-        url: "hwk8.report/",
-        weekAssigned: 14,
-        due: "5/8/2026",  // Finals
-      },
+      // {
+      //   name: "Hwk 8",
+      //   title: "Technical Report",
+      //   url: "hwk8.report/",
+      //   weekAssigned: 14,
+      //   due: "5/7/2027",  // Finals
+      // },
       // // {
       // //   name: "Hwk 7 (OneLaneBridge)",
       // //   title: "One Lane Bridge ",
