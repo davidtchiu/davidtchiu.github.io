@@ -1,4 +1,4 @@
-## CS 475 - Operating Systems
+## CS 456 - Operating Systems
 
 ### Hwk 1: Remote C Environment
 
@@ -18,7 +18,6 @@ It's therefore important that we all code in a common environment, so I've prepa
 - Open VS Code and click on the **"Extensions"** tab on the left hand side. You'll want to search for and install the following packages:
   - **C/C++ (required)** by Microsoft
   - **Remote Development (required)** by Microsoft
-  - **C/C++ Themes (optional)** by Microsoft 
 
 - You may have to restart VS Code after installing these extensions.
 
@@ -26,23 +25,23 @@ It's therefore important that we all code in a common environment, so I've prepa
 
 - I've set up a Linux server for you to connect to and develop on. Make a note of the following information:
   ```
-  Server IP Address: 149.165.172.59
-  Your Username: <your-pugetsound-username>
-  Your Password: <given-in-class>
-  ```  
+  Server IP Address: 149.165.171.136
+  Your Login: your-pugetsound-login
+  Your Password: given-in-class
+  ```
 
 - Open up VS Code, then click on the `View` menu and select `Command Palette`. Then type: `Remote-SSH: Add New SSH Host...`. It should auto-complete after typing the first few letters. Choose to run this command. In the box that pops up, enter:
   ```
-  ssh  <your-pugetsound-username>@IPAddress
+  ssh  your-pugetsound-login@IPAddress
   ```
   For example, mine would look like:
   ```
-  ssh dchiu@149.165.172.59
+  ssh dchiu@149.165.171.136
   ```
 
 - Next, VS Code may ask you to choose an SSH configuration file. If it asks, just select the one that's already selected. 
 
-- Now click on the **"Remote Explorer"** icon the left-hand panel, shown below. Near the top left, select the `Remote` (or `SSH Target` on older versions) option from the pull-down menu that may have "Containers" selected currently. Now you should see the `149.165.172.59` and your username below it. Click on the arrow next to your username to connect.
+- Now click on the **"Remote Explorer"** icon the left-hand panel, shown below. Near the top left, select the `Remote` (or `SSH Target` on older versions) option from the pull-down menu that may have "Containers" selected currently. Now you should see the `149.165.171.136` and your login below it. Click on the arrow next to your username to connect.
 
   <img src="figures/Visual_Studio_Code_and_schedule_js_—_davidtchiu_github_io.png" width="300px" />
 
@@ -50,7 +49,7 @@ It's therefore important that we all code in a common environment, so I've prepa
 
 - VS Code may ask you what platform the remote server is using. Select `Linux` from the option menu if asked. It's going to take a couple minutes for it to install the necessary packages to get you set up.  Once everything is installed, you should see a front page with some information and options on it. Go ahead and exit out of this page to show an empty VS Code editor. 
 
-  - From the left-hand panel, click on the **"Explorer"** icon that looks like like two sheets of paper. Then click on the button called `Open Folder`. Choose `/home/<your-pugetsound-username>` (which should be the default option). Important: This path is your **home directory** on the server. Only you (and I) have access to it. This is where all your code will go for this class.
+  - From the left-hand panel, click on the **"Explorer"** icon that looks like like two sheets of paper. Then click on the button called `Open Folder`. Choose `/home/your-pugetsound-login` (which should be the default option). Important: This path is your **home directory** on the server. Only you (and I) have access to it. This is where all your code will go for this class.
 
 -  You may be prompted for your password again up on the top of the screen, followed by a prompt to trust and accept the secure certificate. Click the check box then select `Yes` on this dialog box.
 

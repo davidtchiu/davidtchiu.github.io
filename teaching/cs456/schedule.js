@@ -220,7 +220,7 @@ let days = {
 };
 
 // print out the schedule to HTML
-const schedule = new CourseCalendar("1/19/2026", days, MWF);
+const schedule = new CourseCalendar("1/18/2027", days, MWF);
 schedule.generateHTMLResources();
 schedule.generateHTMLAssigments();
 schedule.generateHTMLCalendar();
