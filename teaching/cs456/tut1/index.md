@@ -1,4 +1,4 @@
-## CS 475 - Operating Systems
+## CS 456 - Operating Systems
 
 ### Lab 1: The Basics of C (Not Graded)
 

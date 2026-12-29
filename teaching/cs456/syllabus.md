@@ -19,9 +19,6 @@ A grade of C- or higher in the following course(s) is required:
  - CSCI 281: Assembly Language and Computer Architecture
 
 
-
-
-
 #### Required Textbook
 
 - Silberschatz, Galvin, and Gagne. [Operating Systems Concepts](https://www.amazon.com/Operating-System-Concepts-Abraham-Silberschatz/dp/0470128720). 8th Ed. or greater. (Required)
@@ -72,5 +69,13 @@ Your overall grade is assessed as follows:
 
 
 {% include syllabus-my-boilerplate.md %}
+
+#### Random Code Scrutiny
+As an AI-proofing measure, after the completion of each assignment, I will randomly select a subset of students to participate in individual code reviews in my office. During this "oral exam," we will comb through your code, and I will ask you detailed questions about its implementation, design decisions, and behavior.
+
+Your performance during the code review may directly impact your grade on the assignment, in both negative or positive directions. Demonstrating a strong understanding of your code may result in an upward adjustment to your grade, even if your submitted code contains errors. Conversely, an inability to explain or demonstrate an understanding of your own code may result in a substantial grade reduction, even if your submitted code compiles and runs perfectly. 
+
+Selections are made independently for each assignment, so you should not assume that you won't be selected in consecutive weeks!
+
 
 {% include syllabus-univ-boilerplate.md %}

@@ -1,4 +1,4 @@
-## CS 475 - Operating Systems
+## CS 456 - Operating Systems
 
 ### Hwk 6: Stressing out the CFS
 In this assignment, you will experimentally observe a fundamental property of modern operating systems: the CPU scheduler. As you learned in class, CPU schedulers are "fairer" to I/O-bound processes by prioritizing human-perceived responsiveness, even under heavy CPU load. You will write a program that launches: several CPU-bound processes (CPU hogs), and one interactive, I/O-bound process that periodically simulates a “click" (as in  a user pressing a key or clicking a mouse).

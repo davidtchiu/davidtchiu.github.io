@@ -1,4 +1,4 @@
-## CS 475 - Operating Systems
+## CS 456 - Operating Systems
 
 ### Hwk 3: ls2 -  Suped-Up `ls` Command
 As you already know,  the `ls` UNIX command lists all files and directories in a given directory. The default mode of `ls` is to only list the top-level contents in the given path. It does not, unless instructed to, automatically descend into all the subdirectories to print out a file system tree.

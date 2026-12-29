@@ -1,4 +1,4 @@
-## CS 475 - Operating Systems
+## CS 456 - Operating Systems
 
 ### OS Technical Report
 This course teaches broadly the various concepts that show up in modern operating systems, but due to its influence, we've also put a lot of emphasis on UNIX-based operating systems (e.g., Linux). In this assignment you are asked to research and produce report on an OS (or an OS breakthrough) of your own choosing.

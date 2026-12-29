@@ -1,4 +1,4 @@
-## CS 475 - Operating Systems
+## CS 456 - Operating Systems
 
 ### Lab 2: Pointers and Addressing (Not Graded)
 

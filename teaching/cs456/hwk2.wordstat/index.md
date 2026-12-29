@@ -1,4 +1,4 @@
-## CS 475 - Operating Systems
+## CS 456 - Operating Systems
 
 ### Hwk 2: Word Stats
 You're ready to tackle your first real C program for this class! This assignment tries to incorporate almost all of the concepts you learned in the first two "C labs" to make sure you start with strong foundation.  You are to write a program that reports some basic statistics on user-input strings. When your program begins, it should ask the user to enter a string. This assignment will hit on important C concepts, emphasizing pass-by-reference, user-input, structs, string manipulation, and pointers.

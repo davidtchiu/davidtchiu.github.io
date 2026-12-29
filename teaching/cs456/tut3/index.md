@@ -1,4 +1,4 @@
-## CS 475 - Operating Systems
+## CS 456 - Operating Systems
 
 ### Lab 3: Dynamic Memory Allocation (Not Graded)
 

@@ -1,4 +1,4 @@
-## CS 475 - Operating Systems
+## CS 456 - Operating Systems
 
 ### Hwk 5: Parallel Convolution (Edge Detection and Sobel Filters)
 Ever wonder how self-driving cars detect lane and boundaries to navigate safely on roads? Lane departure is a safety feature in most cars nowadays. Or, have you wondered how doctors can use imaging techniques to identify tumors with great accuracy? Or, how you can "magically erase" certain objects in a photo on your phones? For these tools to enable these features, they need to tune out all the noise and focus on the outlines so that object boundaries are more prominent. 
