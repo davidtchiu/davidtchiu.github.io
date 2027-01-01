@@ -50,11 +50,12 @@ let days = {
       "Reading: The Innovators, Chap 1, pg 7-33"
       ,
     // wk 7
-    "Discussion: Ada Lovelace and Note G",
+    "Discussion: A.A.L.",
     "Work or Scrutiny: odds",
-      "Reading: The Innovators, Chap 1, pg 7-33",
-      "Optional: <a href='https://writings.stephenwolfram.com/2015/12/untangling-the-tale-of-ada-lovelace/'>Untangling the Tale of Ada Lovelace</a>",
-      "Optional: <a href='https://www.fourmilab.ch/babbage/sketch.html'>Menabrea Translation</a>",
+      "Reading: The Innovators, Chap 1, pg 7-33" + "<br>" +
+      "Optional: <a href='https://writings.stephenwolfram.com/2015/12/untangling-the-tale-of-ada-lovelace/'>Untangling the Tale of Ada Lovelace</a>"  + "<br>" +
+      "Optional: <a href='https://www.fourmilab.ch/babbage/sketch.html'>Menabrea Translation</a>" + "<br>" +
+      "",
       ,
     // wk 8
     "<strong><emph>Spring break</emph></strong>",
