@@ -56,7 +56,6 @@ let days = {
       "Optional: <a href='https://writings.stephenwolfram.com/2015/12/untangling-the-tale-of-ada-lovelace/'>Untangling the Tale of Ada Lovelace</a>"  + "<br>" +
       "Optional: <a href='https://www.fourmilab.ch/babbage/sketch.html'>Menabrea Translation</a>" + "<br>" +
       "",
-      ,
     // wk 8
     "<strong><emph>Spring break</emph></strong>",
     "<strong><emph>Spring break</emph></strong>",
