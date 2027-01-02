@@ -30,30 +30,29 @@ let days = {
     ,
     // wk 3
     "Discussion: Ancient Babylonians",
-    "Work or Scrutiny: odds",
+    "Work or Scrutiny: odds #1",
       "Reading: <a href='https://drive.google.com/file/d/1uh_EGzpqH4xVik-L-jJVr2QsKESkXXVN/view?usp=drive_link'>Babylonian Mathematics</a>" + "<br>" + 
       "Reading: <a href='https://drive.google.com/file/d/1YMTwtQwo0hKZcMlnGkwGc0MscgLVi4x7/view?usp=drive_link'>Ancient Bablyonian Algos</a>" + "<br>" +
       "",
     // wk 4
-    "Discussion: Egyptian Multiplication", // 
-    "Work or Scrutiny: evens",
+    "Discussion: Egyptian Multiplication", 
+    "Work or Scrutiny: evens #1",
       "Reading: <a href='https://drive.google.com/file/d/1Gc2KJQo67vMR6yNgouRqii7we0mlHA2F/view?usp=drive_link'>Rhind Papyrus</a>" + "<br>" +
       "",
     // wk 5
-    "Discussion: Euclid", // 
-    "Work or Scrutiny: odds",
+    "Discussion: Euclid", 
+    "Work or Scrutiny: odds #2",
       "Reading: <a href='https://www.euclids-elements.org/elements/books/bookVII/propositions/propVII2/'>Elements Book VII Prop 2"
       ,
     // wk 6
     "Discussion: Babbage's Engines", // tech, resource, and data discussions
-    "Work or Scrutiny: evens",
+    "Work or Scrutiny: evens #2",
       "Reading: The Innovators, Chap 1, pg 7-33"
       ,
     // wk 7
     "Discussion: A.A.L.",
-    "Work or Scrutiny: odds",
-      "Reading: The Innovators, Chap 1, pg 7-33" + "<br>" +
-      "Optional: <a href='https://writings.stephenwolfram.com/2015/12/untangling-the-tale-of-ada-lovelace/'>Untangling the Tale of Ada Lovelace</a>"  + "<br>" +
+    "Work or Scrutiny: odds #3",
+      "Reading: <a href='https://writings.stephenwolfram.com/2015/12/untangling-the-tale-of-ada-lovelace/'>Untangling the Tale of Ada Lovelace</a>"  + "<br>" +
       "Optional: <a href='https://www.fourmilab.ch/babbage/sketch.html'>Menabrea Translation</a>" + "<br>" +
       "",
     // wk 8
@@ -61,38 +60,36 @@ let days = {
     "<strong><emph>Spring break</emph></strong>",
       "",
     // wk 9
+    "Discussion: Early computers",
+    "Work or Scrutiny: evens #3",
+      "Reading: The Innovators, Chap 2, pp 35-85",
+    // wk 10
     "Show-n-Tell: evens",
     "Show-n-Tell: odds",
       "",
-    // wk 10
-    "Discussion: Early computers",
-    "Work or Scrutiny: evens",
-      "Reading: The Innovators, Chap 2, pp 35-85",
-    "Discussion: Early Programming",
-    "Work or Scrutiny: evens",
-      "Reading: The Innovators, Chap 3, pp 85-129",
     // wk 11
-    "Discussion: Bell Labs, Transistor",
-    "Work or Scrutiny: odds",
-      "Reading: The Innovators, Chap 4, pg 131-169",
+    "Discussion: Early Programming",
+    "Work or Scrutiny: odds #4",
+      "Reading: The Innovators, Chap 3, pp 85-129",
     // wk 12
-    "Discussion: The Chip",
-    "Work or Scrutiny: odds",
-      "Reading: The Innovators, Chap 5, pg 171-199",
+    "Discussion: Bell Labs, Transistor",
+    "Work or Scrutiny: evens #4",
+      "Reading: The Innovators, Chap 4, pg 131-169",
     // wk 13
-    "Screening: Fairchild Semiconductors",
-    "Work or Scrutiny: evens",
-      "",
+    "Discussion: The Chip",
+    "Work or Scrutiny: odds #5",
+      "Reading: The Innovators, Chap 5, pg 171-199",
     // wk 14
-    "Team-led discussion: Topic TBD",
-    "Work or Scrutiny: odds",
-      "Reading: ",
-    // wk 15
-    "Team-led discussion: Topic TBD",
-    "No classes - Reading Period",
-      "Saturday: Math/CS Day Presentations!",
-    // wk final
+    "Student-led topic",
+    "Work or Scrutiny: evens #5",
       "",
+    // wk 15
+    "Student-led topic",
+    "<strong><emph>No classes - Reading Period</emph></strong>",
+      "Saturday: Math/CS Day Presentations!",
+      "",
+    // wk final
+    "",
     "<strong>Final Reflections @ 2:00</strong>",
       ""
     ,
