@@ -86,8 +86,7 @@ let days = {
     // wk 15
     "Student-led topic",
     "<strong><emph>No classes - Reading Period</emph></strong>",
-      "Saturday: Math/CS Day Presentations!",
-      "",
+      "<strong><emph>Saturday: Math/CS Day Presentations!</emph></strong>",
     // wk final
     "",
     "<strong>Final Reflections @ 2:00</strong>",
