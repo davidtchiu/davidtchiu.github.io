@@ -56,7 +56,7 @@ on the performance of a process and the system in which it executes. -->
 - Memory management and virtual memory
 
 #### Grade Breakdown
-Your overall grade is assessed as follows:
+Your final grade will be assessed as follows:
 
 |   | % Weight |
 | :--- | :--- |
